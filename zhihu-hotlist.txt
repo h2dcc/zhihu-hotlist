@@ -1,102 +1,102 @@
-知乎热榜（生成时间：2026-12-04 05:15:36）
+知乎热榜（生成时间：2026-12-04 18:51:49）
 
-1. 巴菲特身家千亿却几十年住在奥马哈的老房子里，他为什么对消费毫无兴趣？
-   https://www.zhihu.com/question/2111377648815548354
-2. 如何评价 Minimax 发布的模型 M4？
-   https://www.zhihu.com/question/2111840738552047329
-3. 宇宙里有没有可能存在既不自转也不公转的星球？
-   https://www.zhihu.com/question/2111149249610175133
-4. RTX5070Ti 跌破万元大关，这个价位是否值得入手？
-   https://www.zhihu.com/question/2111252385414882359
-5. 男子称因拒二房东年租从两千暴涨至两万，遭其泼粪围车，这种涨租幅度合理吗？二房东会面临哪些法律处罚？
-   https://www.zhihu.com/question/2111509353458917391
-6. 存在「唱功好，但难听」的人吗？
-   https://www.zhihu.com/question/2101721417427563447
-7. 为什么这次蓝营输的特别惨？
-   https://www.zhihu.com/question/2110393262230061089
-8. AI 打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？
-   https://www.zhihu.com/question/2072279665423673173
-9. 特种兵每天训练那么严重，会给身体留下后遗症吗？
-   https://www.zhihu.com/question/2010024709601894472
-10. 如何评价《一人之下》第 787（843）话？
-   https://www.zhihu.com/question/2111975334379775353
-11. 魏建军呼吁汽车保持「4 年一换代」节奏避免车型过快贬值，落地有哪些现实难点？
-   https://www.zhihu.com/question/2111031354259460150
-12. 孩子把所有钱都充游戏了，中午在学校吃 9.9 的拼好饭，家长该多给孩子钱吃好点还是不闻不问？
-   https://www.zhihu.com/question/2100598387557123449
-13. 莎士比亚为什么能凭一己之力创造众多英文词汇？
-   https://www.zhihu.com/question/26289502
-14. 长期早睡是一种怎样的体验？
-   https://www.zhihu.com/question/32260203
-15. 如何看待 DeepSeek 划分开源 AI 门槛，设三道防线？此举有哪些考量？
-   https://www.zhihu.com/question/2111927121010620037
-16. 高铁上 43 元哈根达斯、 10 元矿泉水成常见选择，2 元水却要主动询问才能买到，这合理吗？平价商品为何难买？
-   https://www.zhihu.com/question/2111781748023620904
-17. 怎么看 iPhone Duo 内屏持续开裂，维修零件出现短缺，甚至需要同时更换铰链和两块电池？
-   https://www.zhihu.com/question/2111761501463892344
-18. 太空中只能用铅笔，是真的吗？对此你有何了解？
-   https://www.zhihu.com/question/536253091
-19. 李白满腹经纶为什么得不到重用？
-   https://www.zhihu.com/question/1975209971751871694
-20. GTA6 为什么要翻译成侠盗猎车手 6，不觉得奇怪吗？
-   https://www.zhihu.com/question/2106459781527617955
-21. Anthropic IPO 最大输家被指为 OpenAI，为何 OpenAI 营收过千亿却融不到 200 亿美元？
-   https://www.zhihu.com/question/2111121250416326341
-22. 如果只能选择一部影视作品代表你对于 2026 年的记忆，你会选择哪部？
-   https://www.zhihu.com/question/2111053813159289854
-23. 2026/27 赛季，曼联 1-2 纽卡，如何评价本场比赛？
-   https://www.zhihu.com/question/2111728231112037310
-24. 这两年电池厂商都疯狂卷磷酸铁锂电池，为什么没有人去卷三元锂呢？
-   https://www.zhihu.com/question/1956391838735926558
-25. 如何看待或评价某些家长说的「孩子学不学无所谓，只要健康快乐就行」这句话？
-   https://www.zhihu.com/question/2111256423682396953
-26. 为啥撞车后总是看到雨刮器在摆动？
-   https://www.zhihu.com/question/640323587
-27. 有哪些简单的家常小菜分享呢？
-   https://www.zhihu.com/question/1941985445903827750
-28. 金刚狼为什么能成为《X 战警》系列最重要的角色之一？
-   https://www.zhihu.com/question/22411858
-29. 如何坦然面对自己的失败？
-   https://www.zhihu.com/question/37555333
-30. 中国人在创作日本「动画」‌的「同人」‌时该如何避免「中味」‌？
-   https://www.zhihu.com/question/1982522180815312382
-31. 有哪些好吃易做的美食，可以分享一下吗？
-   https://www.zhihu.com/question/1898013322168731400
-32. 张学良退兵关内是「怕死」还是什么原因？
-   https://www.zhihu.com/question/2108522709856547343
-33. 智能汽车的发展，应优先满足个体体验，还是优先考虑公共利益？
-   https://www.zhihu.com/question/2111545552311805584
-34. 12 月初罕见大回暖，专家却集体预警寒潮风险，该怎么理解这场「反常回暖」的危险信号？
-   https://www.zhihu.com/question/2111058666912757195
-35. 你是如何看待中国父母的望子成龙，望女成凤的？
-   https://www.zhihu.com/question/314459825
-36. 从个人计算机的发展史看，AI PC 会成为下一代电脑的必然形态，还是一轮短期的概念热潮？
-   https://www.zhihu.com/question/2101697636319191430
-37. 一份稳定但是毫无上升空间的工作，该不该趁早辞职？
-   https://www.zhihu.com/question/2079425133970773328
-38. 这个世界上绝大多数痛苦源于什么？
-   https://www.zhihu.com/question/2107989988457571333
-39. 怎样除甲醛效果最好呢？新办公室放绿萝管用吗？
-   https://www.zhihu.com/question/2082892993519006088
-40. 巴菲特投资成功的真正秘密在哪里？
-   https://www.zhihu.com/question/50946448
-41. 不知道给孩子做什么饭了，有没有好的建议？
-   https://www.zhihu.com/question/1543284072
-42. 中方对法、英、德、意、日、韩等 49 国单方面免签政策，延长至 2028 年年底，如何看待此次延期？
-   https://www.zhihu.com/question/2111132826389181324
-43. 张水华破个人纪录夺冠后辞职专心跑步，一个多月奖金超 26 万，普通人效仿可行吗？
-   https://www.zhihu.com/question/2107849582583600911
-44. 白月光烂掉是什么感觉？
+1. 金正恩逛天津拎走特产麻花、参观乳品公司现场喝牛奶，他首次对华国事访问为何去了天津？
+   https://www.zhihu.com/question/2111901218402591505
+2. 如何看待美国众议院下周预计将就永久禁止中国汽车进入美国进行投票？这对中国汽车行业会有什么影响？
+   https://www.zhihu.com/question/2111844258558890741
+3. 如何评价 minimax M4 登顶国模 sota，前端能力比肩 opus5.5，算是有力反驳了蒸馏论吗？
+   https://www.zhihu.com/question/2112081389369806955
+4. 人形机器兵首次亮相中国航展，这是什么？与机器狼协同执行任务，展现了哪些作战能力？背后涉及哪些突破？
+   https://www.zhihu.com/question/2111748960641738369
+5. 曾经被称为「纸黄金」的邮票如今转手流通困难，年轻人没兴趣是它失宠的原因吗？
+   https://www.zhihu.com/question/2111845443449643577
+6. 怎么看 Qwen4-35B-A3B 正式开源，有什么优势？
+   https://www.zhihu.com/question/2112150301759256565
+7. 博主称遭谢娜盗图融 AI 发营业图，谢娜摄影师承认并道歉，你怎么看明星用 AI 发营业照的行为？
+   https://www.zhihu.com/question/2111546754600657359
+8. 颜宁否认 Nature 论文造假，称是「电生理记录饱和阶段数据处理的常规操作」，如何看待这一回应？
+   https://www.zhihu.com/question/2112131736037618636
+9. 婆婆在明知泡面过期的情况下给了我一箱泡面，我表面开心收下但是心里不太舒服，可以被理解吗？
+   https://www.zhihu.com/question/2109658588734026595
+10. 为什么倚天中，张三丰一生心血创出的武功太极拳剑不如九阴中最下乘的武学？
+   https://www.zhihu.com/question/2000248993305892299
+11. 尼泊尔宣布泥石流灾害中失踪的 3915 人全部遇难，哪些信息值得关注？
+   https://www.zhihu.com/question/2111769933046608316
+12. 金正恩结束访华乘专列离开天津，此次访华对朝鲜有哪些重要意义？
+   https://www.zhihu.com/question/2112118375400988763
+13. 为什么老外的 house 是独栋，中国的别墅也建成小区的形式?
+   https://www.zhihu.com/question/1040826990
+14. 国产抗日 FPS《烽火十四》发布全新实机演示，去掉后退键的设计有意思吗？
+   https://www.zhihu.com/question/2112140130655942400
+15. 如何评价万项在采访中说「我可能要一生都在治愈童年，希望未来更坚强不再害怕」？他从前经历了什么？
+   https://www.zhihu.com/question/2112093683172501386
+16. 怎么看待媒体曝沙特一海军营地发生意外事故，包括海军总司令在内的多名叙利亚高级军官身亡？
+   https://www.zhihu.com/question/2111932896898455440
+17. 除了常见粮食作物外，还有哪些植物淀粉含量比较高？
+   https://www.zhihu.com/question/66975852
+18. 科技部发布智能机器人研发伦理指引，要求机器人标明身份、不得伪装成人，人类可随时关停，如何看待这一规定？
+   https://www.zhihu.com/question/2111066044882278138
+19. 如何评价《星布谷地》公测？
+   https://www.zhihu.com/question/2112098795446081520
+20. 导师只给了一个很模糊的修改意见，比如「再深入一点」「逻辑不够清晰」，应该怎么追问才能得到具体指导？
+   https://www.zhihu.com/question/2105458643856515741
+21. 耿同学回应颜宁论文数据问题，称「身份越特殊，越要说清楚」，事件后续会如何发展？
+   https://www.zhihu.com/question/2111948118111544973
+22. 比特币一度跌破 5.1 万美元，美国国家安全局预警 AI 或威胁加密技术，AI 真的能够攻破比特币吗？
+   https://www.zhihu.com/question/2111883422478099140
+23. 如何才能做出超好吃的水煮牛肉？
+   https://www.zhihu.com/question/34875276
+24. 当孩子想成为电竞选手时，家长应该如何支持和引导？
+   https://www.zhihu.com/question/2041121264903968203
+25. 空心菜有那些做法？
+   https://www.zhihu.com/question/1939075184540755581
+26. 多个沉寂长达 17 年的比特币地址被激活，这意味着什么？会对加密货币市场产生什么影响？
+   https://www.zhihu.com/question/2111895248091869328
+27. 有哪些关于食物的冷知识？
+   https://www.zhihu.com/question/1360822362
+28. 那威因心血管疾病去世，天冷的时候更容易心梗是真的吗？日常哪些不起眼的信号其实需要重视？
+   https://www.zhihu.com/question/2111932605226678001
+29. 如何处理孩子和同学的关系?
+   https://www.zhihu.com/question/2021149894610617271
+30. 如何看待字节 Seed 回应坚持「不蒸馏」，原因是难以持续且不利于创新？
+   https://www.zhihu.com/question/2111900061819072801
+31. 什么食物是你一辈子百吃不腻的？
+   https://www.zhihu.com/question/356983546
+32. 《一人之下》张楚岚的父亲张予德干什么去了？
+   https://www.zhihu.com/question/312573726
+33. 白月光烂掉是什么感觉？
    https://www.zhihu.com/question/1897126780223067616
-45. 全国电视开机率已跌到 30%，为什么大家宁看手机也不开电视？开机广告该被全面取消吗？
-   https://www.zhihu.com/question/2110106275241538708
-46. 在你心中，青辣椒炒什么最好吃？
-   https://www.zhihu.com/question/413384143
-47. 湖北丹水河遭污水排污鱼虾大面积死亡，4 名嫌犯被抓，多人被停职，为啥过去没发现？监管部门该承担啥责任？
-   https://www.zhihu.com/question/2110355642217133188
-48. 一身神装的张无忌，打个「速成班」周芷若，咋就那么费劲呢？
-   https://www.zhihu.com/question/1992976297853462288
-49. 在许飞和厉娜这场恨海情天中，到底谁是狼人？
-   https://www.zhihu.com/question/2101339671611406153
-50. 为什么跟 NPD 没法正常讲道理?
-   https://www.zhihu.com/question/1909550716978197289
+34. 如果曼联从英超降级，会带来什么影响？
+   https://www.zhihu.com/question/1944810027643806715
+35. 柯斯特利金的《代数学引论》写的怎么样？是否值得一看？
+   https://www.zhihu.com/question/35916870
+36. 汽车底盘的好或者坏，整或者散，到底是主观感受，还是确实能开出区别？
+   https://www.zhihu.com/question/1986755480643723831
+37. 冯骥称 AI 带来了「工具平权」，却没有「分钱平权」，靠常规交付吃饭的腰部从业者出路在哪？
+   https://www.zhihu.com/question/2110727884851471812
+38. 是不是任何一个牌佬，穿到《游戏王》里都能大杀四方？
+   https://www.zhihu.com/question/2110803510673646240
+39. 2027 年中冠联赛增设城市组，省超冠军参赛，第一名直通中乙联赛，这一规划可行性如何？
+   https://www.zhihu.com/question/2112086352024162802
+40. 在亲子关系中，父母最容易迷失的地方是什么？
+   https://www.zhihu.com/question/2111378982532814221
+41. 2627 赛季 NBA 常规赛湖人 129:123 鹈鹕，如何评价这场比赛？
+   https://www.zhihu.com/question/2111750139534693175
+42. 分享一下你最喜欢的食物吧?
+   https://www.zhihu.com/question/4093235862
+43. 你和旅途中遇见的朋友现在关系如何？
+   https://www.zhihu.com/question/427975604
+44. 如何看待 DeepSeek 发布 AI 系统性风险管理政策，最强模型开源将面临更严审核？
+   https://www.zhihu.com/question/2111930890460868895
+45. 孩子把所有钱都充游戏了，中午在学校吃 9.9 的拼好饭，家长该多给孩子钱吃好点还是不闻不问？
+   https://www.zhihu.com/question/2100598387557123449
+46. 张学良退兵关内是「怕死」还是什么原因？
+   https://www.zhihu.com/question/2108522709856547343
+47. 小学班主任 1 天没收 3 本「纸质短剧」，内容不是霸总就是重生，这对孩子的危害有多大？卖「纸质短剧」违法吗？
+   https://www.zhihu.com/question/2110708767037957693
+48. 卤肉怎么做？
+   https://www.zhihu.com/question/291840812
+49. 巴菲特的投资理念并不复杂，为什么真正能实践并取得成功的人却很少？
+   https://www.zhihu.com/question/2111359544647316445
+50. 特种兵每天训练那么严重，会给身体留下后遗症吗？
+   https://www.zhihu.com/question/2010024709601894472
